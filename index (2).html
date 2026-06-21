@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mystic Primrose — Coming Soon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Marcellus&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+
+    <div class="logo">
+      <div class="logo-ring">
+        <span class="logo-glyph">✦</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button class="icon-btn" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 3h2l.4 2M7 13h10l3-7H5.4M7 13L5.4 5M7 13l-1.7 5h12.4M9 21a1 1 0 100-2 1 1 0 000 2zM17 21a1 1 0 100-2 1 1 0 000 2z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Account">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 19.5c1.6-3.4 4.4-5 7.5-5s5.9 1.6 7.5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Live date banner -->
+  <div class="banner">
+    This website will go live on <strong>1 July 2026</strong>.
+  </div>
+
+  <!-- Hero -->
+  <main class="hero">
+    <h1 class="hero-title">
+      <span>Coming</span>
+      <span>Soon</span>
+    </h1>
+
+    <div class="timer" id="timer" role="timer" aria-label="Countdown to launch">
+      <div class="timer-unit">
+        <span class="timer-num" id="days">00</span>
+        <span class="timer-label">days</span>
+      </div>
+      <div class="timer-divider">:</div>
+      <div class="timer-unit">
+        <span class="timer-num" id="hours">00</span>
+        <span class="timer-label">hrs</span>
+      </div>
+      <div class="timer-divider">:</div>
+      <div class="timer-unit">
+        <span class="timer-num" id="minutes">00</span>
+        <span class="timer-label">min</span>
+      </div>
+      <div class="timer-divider">:</div>
+      <div class="timer-unit">
+        <span class="timer-num" id="seconds">00</span>
+        <span class="timer-label">sec</span>
+      </div>
+    </div>
+
+    <!-- Category grid -->
+    <div class="grid">
+      <a class="card card--tall" href="#" aria-label="Crystals">
+        <div class="card-img card-img--crystals"></div>
+        <span class="card-label">Crystals</span>
+      </a>
+
+      <a class="card card--full" href="#" aria-label="Tarot Cards">
+        <div class="card-img card-img--tarot"></div>
+        <span class="card-label">Tarot Cards</span>
+      </a>
+
+      <a class="card" href="#" aria-label="Spell Jars">
+        <div class="card-img card-img--spelljars"></div>
+        <span class="card-label">Spell Jars</span>
+      </a>
+    </div>
+
+    <p class="contact-line">
+      Till then you can contact us on
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="ig-link">Instagram</a>.
+    </p>
+  </main>
+
+  <div class="bg-glow bg-glow--top"></div>
+  <div class="bg-glow bg-glow--bottom"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
